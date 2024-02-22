@@ -10,7 +10,7 @@
 
 <!-- AAUTORES -->
 ## Autores 👨‍💻
-| <img src="https://github.com/marappoli/RollYourTable/blob/main/images/amanda2.jpeg" alt="Amanda" width="150"/> | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/lucca2.jpeg" alt="Lucca" width="150"/> | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/marcella2.jpeg" alt="Marcella" width="150"/> |
+| <img src="https://github.com/marappoli/RollYourTable/blob/main/images/amanda2.jpeg" alt="Amanda" width="150"/> | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/marcella2.jpeg" alt="Marcella" width="150"/> |
 |:-------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------:|
 | [Amanda Pollo Sarlo](https://github.com/amandapollosarlo)  | [Marcella Rappoli Bedinelli](https://github.com/marappoli)                                                                                
 | R.A: 22.121.047-9 | R.A: 22.121.076-8                                                                                                                                                 
