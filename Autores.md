@@ -15,7 +15,7 @@ Aluna de Ciência da Computação no Centro Universitário FEI, com experiência
 <!-- Guilherme Vieira Silva Gonçalves -->
 ## Guilherme Viera Silva Gonçalves
   
-bla bla bla
+Como estudante de Ciência da Computação, sou apaixonado por tecnologia, programação e estatística. Atualmente sou estagiário de politicas de cobrança no Banco Safra, onde desenvolvo estudos, análises, criação de politicas e acompanhamentos de perfomance da financeira. Na graduação fui monitor do Projeto Maratona de Programação, pude auxiliar outros alunos a aprimorar suas habilidades em programação competitiva e avançada. Também concluí uma bolsa de Iniciação Científica pela FAPESP, onde desenvolvi metodologias para o uso da tecnologia na área médica.
 
 <!-- Kenzo Sugai -->
 ## Kenzo Sugai
