@@ -1,11 +1,11 @@
-## CC7532 - TÓPICOS AVANÇADOS DE ENGENHARIA DE SOFTWARE - CENTRO UNIVERSITÁRIO FEI
+## CC7532/CC7540 - TÓPICOS AVANÇADOS DE ENGENGHARIA DE SOFTWARE/GESTÃO DE PROJETOS DE SOFTWARE - CENTRO UNIVERSITÁRIO FEI
 
 ***
 
 <!-- INTRODUCAO -->
 ## Introdução 💻
 
-Repositório destinado ás entregas da matéria de Tópicos Avançados de Engenharia de Software
+Repositório destinado ás entregas da matéria de Tópicos Avançados de Engenharia de Software e Gestão de Projetos de Software
   
 
 ***
