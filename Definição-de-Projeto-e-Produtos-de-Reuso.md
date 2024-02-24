@@ -2,9 +2,7 @@
 
 ***
 
-Segundo a Organização Mundial da Saúde (OMS), a dengue é endêmica em mais de 100 países, com uma estimativa de 4,2 milhões de casos de dengue em 2024 no Brasil. Um projeto nesse âmbito pode aproveitar tecnologias de informação e comunicação para desenvolver sistemas de monitoramento, prevenção e conscientização. A aplicação de análise de dados geoespaciais pode contribuir para prever surtos, mapear áreas de risco e aprimorar a alocação de recursos, enquanto aplicativos móveis e plataformas online podem disseminar informações sobre sintomas, medidas preventivas e acesso aos serviços de saúde, promovendo uma abordagem integrada e eficaz no enfrentamento da dengue.
-
-Fonte: https://veja.abril.com.br/saude/saude-estima-42-milhoes-de-casos-de-dengue-no-pais-em-2024
+Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocupação central para governos, instituições médicas e cidadãos. Longas esperas em filas para consultas, exames e vacinas podem ser frustrantes e até mesmo prejudiciais para a saúde pública. Para abordar esse desafio, propomos o desenvolvimento de um aplicativo móvel de gerenciamento de filas hospitalares. O objetivo principal deste projeto é fornecer aos usuários informações em tempo real sobre o status das filas de espera em hospitais próximos, permitindo que escolham o local com a menor espera para seus serviços de saúde.
 
 ## Produtos de Reuso
 
