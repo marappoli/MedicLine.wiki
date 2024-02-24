@@ -1,11 +1,3 @@
-<!-- INTRODUCAO -->
-## Introdução 💻
-
-Repositório destinado ás entregas da matéria de Tópicos Avançados de Engenharia de Software e Gestão de Projetos de Software
-  
-
-***
-
 <!-- AAUTORES -->
 ## Autores 👨‍💻
 | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/amanda2.jpeg" alt="Amanda" width="150"/> | <img src="https://github.com/marappoli/RollYourTable/blob/main/images/marcella2.jpeg" alt="Marcella" width="150"/> | <img src="https://avatars.githubusercontent.com/u/79611160?v=4" alt="Kenzo" width="150"/> | <img src="https://avatars.githubusercontent.com/u/88863957?v=4" alt="Guilherme" width="150"/>
