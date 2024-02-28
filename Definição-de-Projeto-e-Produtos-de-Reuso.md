@@ -8,4 +8,20 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 
 ***
 
-bla bla bla
+* Framework de Interface de Usuário (UI): React Native
+
+* Banco de Dados: MySQL
+
+* APIs de Geolocalização: Google Maps API
+
+* Sistema de Autenticação e Autorização: Firebase Authentication
+
+* Componentes de Agendamento: FullCalendar 
+
+* Notificações Push: Firebase Cloud Messaging
+
+* Gestão de Filas e Tempo de Espera: Filas de prioridade
+
+* Testes Automatizados: Jest
+
+* Logs e Monitoramento: ELK Stack (Elasticsearch, Logstash, Kibana)
