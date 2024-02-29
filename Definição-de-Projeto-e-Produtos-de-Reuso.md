@@ -25,3 +25,8 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 * Testes Automatizados: Jest
 
 * Logs e Monitoramento: ELK Stack (Elasticsearch, Logstash, Kibana)
+
+## Técnicas
+
+***
+
