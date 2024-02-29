@@ -8,7 +8,7 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 
 ***
 
-# Reuso de Componentes
+### Reuso de Componentes
 * Framework de Interface de Usuário (UI): React Native
 > Para construir interfaces de usuário consistentes e responsivas para dispositivos móveis.
 
