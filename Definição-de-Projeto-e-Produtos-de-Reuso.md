@@ -43,6 +43,18 @@ para garantir a qualidade e a robustez da aplicação, reduzindo a necessidade d
 
 ***
 
+* Padrões de Projeto e Padrões de Arquitetura
+> MVC, cliente-servidor
+
+* Frameworks de Aplicação
+> Conjuntos de classes
+
+* Desenvolvimento Baseado em Componentes
+> Diminui a complexidade e permite que cada componente empregado seja focado em apenas uma funcionalidade ou um conjunto de funcionalidades semelhantes.
+
+* Orientação a Serviços
+> Integra muitas tecnologias, ferramentas e usa serviços diversos.
+
 ## Referências
 
 [Reclamação Filas de Hospitais](https://www.cnnbrasil.com.br/saude/fila-de-espera-e-a-principal-reclamacao-de-pacientes-do-sus-em-sp-diz-pesquisa/)
