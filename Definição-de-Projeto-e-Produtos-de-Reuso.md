@@ -9,6 +9,7 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 ***
 
 * Framework de Interface de Usuário (UI): React Native
+> Para construir interfaces de usuário consistentes e responsivas para dispositivos móveis.
 
 * Banco de Dados: MySQL
 
