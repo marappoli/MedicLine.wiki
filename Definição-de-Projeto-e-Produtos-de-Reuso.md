@@ -8,9 +8,7 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 
 ***
 
-### Reuso de Componentes
-
-### Reusos de Objetos e Funções
+### Reusos de Componentes
 
 * Framework de Interface de Usuário (UI): React Native
 > Para construir interfaces de usuário consistentes e responsivas para dispositivos móveis.
@@ -30,14 +28,16 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 * Notificações Push: Firebase Cloud Messaging
 > Para enviar lembretes de consulta e atualizações importantes aos pacientes e médicos.
 
-* Gestão de Filas e Tempo de Espera: Filas de prioridade
-> Para otimizar o fluxo de pacientes e minimizar os tempos de espera.
-
 * Testes Automatizados: Jest
 para garantir a qualidade e a robustez da aplicação, reduzindo a necessidade de teste manual repetitivo
 
 * Logs e Monitoramento: ELK Stack (Elasticsearch, Logstash, Kibana)
 > Para rastrear o desempenho da aplicação, identificar problemas rapidamente e melhorar a experiência do usuário.
+
+### Reuso de Objetos e Funções
+
+* Gestão de Filas e Tempo de Espera: Filas de prioridade
+> Para otimizar o fluxo de pacientes e minimizar os tempos de espera.
 
 ## Técnicas
 
