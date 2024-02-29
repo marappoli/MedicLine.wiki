@@ -29,7 +29,7 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 > Para enviar lembretes de consulta e atualizações importantes aos pacientes e médicos.
 
 * Testes Automatizados: Jest
-para garantir a qualidade e a robustez da aplicação, reduzindo a necessidade de teste manual repetitivo
+> Para garantir a qualidade e a robustez da aplicação, reduzindo a necessidade de teste manual repetitivo
 
 * Logs e Monitoramento: ELK Stack (Elasticsearch, Logstash, Kibana)
 > Para rastrear o desempenho da aplicação, identificar problemas rapidamente e melhorar a experiência do usuário.
