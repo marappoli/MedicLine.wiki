@@ -30,4 +30,10 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 
 ***
 
-* 
+## Referências
+
+[Reclamação Filas de Hospitais](https://www.cnnbrasil.com.br/saude/fila-de-espera-e-a-principal-reclamacao-de-pacientes-do-sus-em-sp-diz-pesquisa/)
+
+[Alta espera em Filas Hospitalares](https://exame.com/brasil/espera-de-mais-de-2-horas-atinge-75-dos-hospitais-privados-de-sp/)
+
+***
