@@ -1,1 +1,1 @@
-                                                   💊 MedicLine: sua fila de espera inteligente 🧠
+<div align="center">💊 MedicLine: sua fila de espera inteligente 🧠<div>
