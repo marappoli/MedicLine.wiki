@@ -1,1 +1,1 @@
-![MEDICLINE](https://github.com/marappoli/MedicLine/assets/79611160/d3a224aa-60b6-4ae9-b51d-208a0f5aed23)
+![MEDICLINE](https://github.com/marappoli/MedicLine/assets/105222261/f78a3eb1-4b33-4a46-bc7a-995892329bbd)
