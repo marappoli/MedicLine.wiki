@@ -7,7 +7,7 @@
 
 Repositório destinado ás entregas da matéria de Tópicos Avançados de Engenharia de Software e Gestão de Projetos de Software sobre a aplicação MedicLine.
 
-O Medcline tem o objetivo de otimizar o tempo de espera em filas de pronto-atendimento em hospitais públicos e privados através de uma aplicação que permita o usuário visualizar o hospital mais próximo e verificar o tempo de fila referente.
+O MedicLine tem o objetivo de otimizar o tempo de espera em filas de pronto-atendimento em hospitais públicos e privados através de uma aplicação que permita o usuário visualizar o hospital mais próximo e verificar o tempo de fila referente.
  
 ***
 
