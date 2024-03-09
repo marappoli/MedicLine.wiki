@@ -6,7 +6,7 @@
 
 * [🏠Introdução](https://github.com/marappoli/Engenharia-de-Software/wiki) 
 * [👨‍💻Autores](https://github.com/marappoli/Engenharia-de-Software/wiki/Autores)
-* [💻Prelúdio do Projeto](https://github.com/marappoli/MedicLine/wiki/Defini%C3%A7%C3%A3o-do-Projeto)
+* [💻Prelúdio do Projeto](https://github.com/marappoli/MedicLine/wiki/Prel%C3%BAdio-do-Projeto)
 * [📓Conteúdo de Gestão de Projeto](https://github.com/marappoli/MedicLine/wiki/Conte%C3%BAdo-de-Gest%C3%A3o-de-Projeto) 
 * [📈Conteúdo de Modelo](https://github.com/marappoli/MedicLine/wiki/Conte%C3%BAdo-de-Modelo)
 * [🗃️Conteúdo de Negócio](https://github.com/marappoli/MedicLine/wiki/Conte%C3%BAdo-de-Neg%C3%B3cio)
