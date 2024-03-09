@@ -62,3 +62,6 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 [Alta espera em Filas Hospitalares](https://exame.com/brasil/espera-de-mais-de-2-horas-atinge-75-dos-hospitais-privados-de-sp/)
 
 ***
+
+## Modelo Canvas
+![MEDICLINE](https://github.com/marappoli/MedicLine/assets/89867844/87f6682e-3cc4-4c3a-b297-a1c18c78145f)
