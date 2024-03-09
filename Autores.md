@@ -20,7 +20,7 @@ Como estudante de Ciência da Computação, sou apaixonado por tecnologia, progr
 <!-- Kenzo Sugai -->
 ## Kenzo Sugai
   
-bla bla bla
+Estudante de Ciência da Computação no Centro Universitário FEI. Atualmente estou atuando como analista de dados junior no Banco Safra. Tenho experiência em linguagens de programação de baixo nível como C/C++ e Java, como também linguagens de alto nível como Python e Javascript. Fui participante da Maratona de Programação em 2021, 2022 e 2023. Em 2022 fui finalista na regional e participante da Nacional da Maratona de Programação. Atualmente, busco desenvolver minhas habilidades em torno de desenvolvimento de Software em conjunto com análise de dados.
 
 <!-- Marcella Rappoli Bedinelli -->
 ## Marcella Rappoli Bedinelli
