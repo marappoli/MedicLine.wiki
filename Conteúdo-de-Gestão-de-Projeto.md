@@ -64,4 +64,5 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 ***
 
 ## Modelo Canvas
-![MEDICLINE](https://github.com/marappoli/MedicLine/assets/89867844/87f6682e-3cc4-4c3a-b297-a1c18c78145f)
+![MEDICLINE (1)](https://github.com/marappoli/MedicLine/assets/89867844/2658ca1f-53e0-49e7-894b-0e0e44780884)
+
