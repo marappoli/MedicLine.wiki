@@ -8,4 +8,4 @@
 
 ##  Modelo Processo Negócio To Be 
 ***
-![Diagrama sem nome drawio](https://github.com/marappoli/MedicLine/assets/105222261/204351d3-05c0-40e5-8aad-5931530fb39a)
+![WhatsApp Image 2024-03-14 at 20 33 16](https://github.com/marappoli/MedicLine/assets/105222261/084a77c8-dc6e-4334-bc85-ed6b4afbd5a1)
