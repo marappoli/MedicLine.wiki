@@ -60,3 +60,55 @@
 ##  Diagrama de Casos de Uso
 ***
 ![WhatsApp Image 2024-03-14 at 20 33 16](https://github.com/marappoli/MedicLine/assets/105222261/084a77c8-dc6e-4334-bc85-ed6b4afbd5a1)
+
+
+### UC - 01 | Realizar Login 🔖
+
+Ator Principal: Usuário
+
+Fluxo Principal: 
+1. O usuário abre o aplicativo MedicLine.
+2. O sistema exibe a tela de login.
+3. O usuário insere seu nome de usuário e senha nos campos apropriados.
+4. O usuário seleciona a opção "Entrar" ou pressiona o botão de login.
+5. O sistema verifica as credenciais do usuário.
+6. Se as credenciais estiverem corretas, o sistema autentica o usuário e o redireciona para a tela principal do aplicativo.
+7. Caso contrário, o sistema exibe uma mensagem de erro indicando que as credenciais são inválidas e permite que o usuário tente novamente.
+
+### UC - 02 | Realizar Cadastro 🔖
+
+Ator Principal: Usuário
+
+Fluxo Principal:
+1. O usuário abre o aplicativo MedicLine.
+2. O sistema exibe a tela de cadastro.
+3. O usuário preenche os campos obrigatórios do formulário de cadastro, incluindo nome completo, endereço de e-mail, número de telefone, data de nascimento e senha desejada.
+4. O usuário seleciona a opção "Enviar" ou pressiona o botão de cadastro.
+5. O sistema verifica se todas as informações fornecidas estão corretas e válidas.
+6. Se os dados estiverem corretos, o sistema cria uma conta para o usuário e o redireciona para a tela de confirmação de cadastro.
+7. Caso contrário, o sistema exibe mensagens de erro indicando quais campos precisam ser corrigidos e permite que o usuário revise e corrija as informações.
+
+### UC - 03 | Consultar Hospitais Próximos 🔖
+
+Ator Principal: Usuário
+
+Fluxo Principal:
+1. O usuário abre o aplicativo MedicLine.
+2. O sistema exibe a tela principal do aplicativo.
+3. O usuário seleciona a opção de consulta de hospitais próximos.
+4. O sistema obtém a localização atual do usuário usando os recursos de geolocalização do dispositivo.
+5. O sistema busca e lista os hospitais próximos à localização do usuário.
+6. O usuário visualiza a lista de hospitais exibidos na tela.
+7. O usuário pode selecionar um hospital específico para ver mais detalhes, como endereço, informações de contato e serviços oferecidos.
+
+### UC - 04 | Consultar Tempo de Espera 🔖
+
+Ator Principal: Usuário
+
+1. O usuário abre o aplicativo MedicLine.
+2. O sistema exibe a tela principal do aplicativo.
+3. O usuário seleciona a opção de consulta de hospitais próximos e visualiza a lista de hospitais.
+4. O usuário seleciona um hospital específico da lista para ver mais detalhes.
+5. O sistema exibe informações adicionais sobre o hospital, incluindo os serviços oferecidos e o tempo de espera estimado para consultas médicas, exames ou vacinas.
+5. O usuário visualiza o tempo de espera estimado para os serviços desejados.
+
