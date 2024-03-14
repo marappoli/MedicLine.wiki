@@ -79,6 +79,7 @@ Fluxo Principal:
 6. Se as credenciais estiverem corretas, o sistema autentica o usuário e o redireciona para a tela principal do aplicativo.
 
 Fluxo Secundário: 
+
 6a. Se o usuário inserir credenciais inválidas:
 - O MedicLine exibe uma mensagem de erro informando ao usuário que as credenciais fornecidas estão incorretas.
 - O usuário tem a opção de tentar novamente ou redefinir a senha.
@@ -101,6 +102,7 @@ Fluxo Principal:
 6. Se os dados estiverem corretos, o sistema cria uma conta para o usuário e o redireciona para a tela de confirmação de cadastro.
 
 Fluxo Secundário: 
+
 6a. Se o usuário inserir informações inválidas:
 - O MedicLine exibe uma mensagem de erro informando ao usuário que algumas informações fornecidas são inválidas ou estão em um formato incorreto.
 - O usuário é solicitado a corrigir as informações incorretas.
@@ -125,6 +127,7 @@ Fluxo Principal:
 7. O usuário pode selecionar um hospital específico para ver mais detalhes, como endereço, informações de contato e serviços oferecidos.
 
 Fluxo Secundário: 
+
 5a. Se não houver hospitais próximos encontrados:
 - O MedicLine exibe uma mensagem informando ao usuário que não foram encontrados hospitais próximos na região.
 - O caso de uso é encerrado.
@@ -145,6 +148,7 @@ Pós-condições: O usuário pode acessar o tempo de espera estimado para consul
 5. O usuário visualiza o tempo de espera estimado para os serviços desejados.
 
 Fluxo Secundário: 
+
 5a. Se não houver informações disponíveis:
 - O MedicLine exibe uma mensagem informando ao usuário que não foram encontrados informações sobre o tempo do espera do hospital selecionado.
 - O caso de uso é encerrado.
