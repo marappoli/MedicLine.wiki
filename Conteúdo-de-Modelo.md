@@ -66,6 +66,10 @@
 
 Ator Principal: Usuário
 
+Pré-condições: O usuário ter cadastro no MedicLine
+
+Pós-condições: Se as credenciais forem válidas, o usuário estará autenticado e poderá acessar as funcionalidades do aplicativo. Se as credenciais forem inválidas, o usuário terá a oportunidade de tentar fazer login novamente.
+
 Fluxo Principal: 
 1. O usuário abre o aplicativo MedicLine.
 2. O sistema exibe a tela de login.
@@ -78,6 +82,10 @@ Fluxo Principal:
 ### UC - 02 | Realizar Cadastro 🔖
 
 Ator Principal: Usuário
+
+Pré-condições: O aplicativo MedicLine está instalado no dispositivo do usuário.
+
+Pós-condições: Se o cadastro for bem-sucedido, o usuário terá uma conta criada no MedicLine e poderá fazer login no aplicativo. Se ocorrerem erros durante o cadastro, o usuário terá a oportunidade de corrigi-los e tentar novamente.
 
 Fluxo Principal:
 1. O usuário abre o aplicativo MedicLine.
@@ -92,6 +100,10 @@ Fluxo Principal:
 
 Ator Principal: Usuário
 
+Pré-condições: O usuário está autenticado no aplicativo MedicLine.
+
+Pós-condições: O usuário pode visualizar os hospitais próximos à sua localização atual no aplicativo MedicLine. O usuário pode acessar informações adicionais sobre cada hospital, conforme necessário.
+
 Fluxo Principal:
 1. O usuário abre o aplicativo MedicLine.
 2. O sistema exibe a tela principal do aplicativo.
@@ -104,6 +116,10 @@ Fluxo Principal:
 ### UC - 04 | Consultar Tempo de Espera 🔖
 
 Ator Principal: Usuário
+
+Pré-condições: O usuário está autenticado no aplicativo MedicLine e visualizou a lista de hospitais próximos.
+
+Pós-condições: O usuário pode acessar o tempo de espera estimado para consultas médicas, exames ou vacinas em um hospital específico no aplicativo MedicLine. O usuário pode usar essas informações para tomar uma decisão informada sobre onde buscar atendimento médico.
 
 1. O usuário abre o aplicativo MedicLine.
 2. O sistema exibe a tela principal do aplicativo.
