@@ -77,7 +77,12 @@ Fluxo Principal:
 4. O usuário seleciona a opção "Entrar" ou pressiona o botão de login.
 5. O sistema verifica as credenciais do usuário.
 6. Se as credenciais estiverem corretas, o sistema autentica o usuário e o redireciona para a tela principal do aplicativo.
-7. Caso contrário, o sistema exibe uma mensagem de erro indicando que as credenciais são inválidas e permite que o usuário tente novamente.
+
+Fluxo Secundário:
+6a. Se o usuário inserir credenciais inválidas:
+- O MedicLine exibe uma mensagem de erro informando ao usuário que as credenciais fornecidas estão incorretas.
+- O usuário tem a opção de tentar novamente ou redefinir a senha.
+- Se o usuário optar por tentar novamente: O fluxo de login é reiniciado a partir do passo 3.
 
 ### UC - 02 | Realizar Cadastro 🔖
 
@@ -94,7 +99,13 @@ Fluxo Principal:
 4. O usuário seleciona a opção "Enviar" ou pressiona o botão de cadastro.
 5. O sistema verifica se todas as informações fornecidas estão corretas e válidas.
 6. Se os dados estiverem corretos, o sistema cria uma conta para o usuário e o redireciona para a tela de confirmação de cadastro.
-7. Caso contrário, o sistema exibe mensagens de erro indicando quais campos precisam ser corrigidos e permite que o usuário revise e corrija as informações.
+
+Fluxo Secundário:
+6a. Se o usuário inserir informações inválidas:
+- O MedicLine exibe uma mensagem de erro informando ao usuário que algumas informações fornecidas são inválidas ou estão em um formato incorreto.
+- O usuário é solicitado a corrigir as informações incorretas.
+- O fluxo de cadastro é interrompido até que todas as informações sejam corrigidas.
+- Após a correção das informações, o fluxo de cadastro é retomado a partir do passo 4 do fluxo principal.
 
 ### UC - 03 | Consultar Hospitais Próximos 🔖
 
@@ -113,6 +124,11 @@ Fluxo Principal:
 6. O usuário visualiza a lista de hospitais exibidos na tela.
 7. O usuário pode selecionar um hospital específico para ver mais detalhes, como endereço, informações de contato e serviços oferecidos.
 
+Fluxo Secundário:
+5a. Se não houver hospitais próximos encontrados:
+- O MedicLine exibe uma mensagem informando ao usuário que não foram encontrados hospitais próximos na região.
+- O caso de uso é encerrado.
+
 ### UC - 04 | Consultar Tempo de Espera 🔖
 
 Ator Principal: Usuário
@@ -128,3 +144,7 @@ Pós-condições: O usuário pode acessar o tempo de espera estimado para consul
 5. O sistema exibe informações adicionais sobre o hospital, incluindo os serviços oferecidos e o tempo de espera estimado para consultas médicas, exames ou vacinas.
 5. O usuário visualiza o tempo de espera estimado para os serviços desejados.
 
+Fluxo Secundário:
+5a. Se não houver informações disponíveis:
+- O MedicLine exibe uma mensagem informando ao usuário que não foram encontrados informações sobre o tempo do espera do hospital selecionado.
+- O caso de uso é encerrado.
