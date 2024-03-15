@@ -19,3 +19,7 @@
 - Testes de usabilidade com usuários reais para identificar e corrigir problemas de usabilidade, garantindo que a aplicação seja acessível e fácil de usar para todos os usuários.
 
 ## Plano e procedimento de teste
+
+## Plano de Projeto
+
+## Plano de GCS e GQS
