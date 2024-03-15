@@ -1,9 +1,9 @@
 ##  Modelo Processo Negócio As Is 
 ***
 ![diagrama-as-is-foto](https://github.com/marappoli/MedicLine/assets/105222261/9e2ad312-17f4-489b-aaf5-cc62c383e896)
-
-##  Modelo Processo Negócio To Be 
 ***
+##  Modelo Processo Negócio To Be 
+
 ![futuro-diagrama-tobe drawio](https://github.com/marappoli/MedicLine/assets/105222261/dd28609e-9298-4923-bb49-3059b1025797)
 ## Detalhamentos das Tarefas
 ### Nome: Realizar o login
@@ -55,12 +55,13 @@
 * Dados de entrada: Tempo de espera nas filas
 * Detalhamento: O Sistema do Hospital fornece as informações de tempo de espera na fila e manda para o Sistema MedicLine
 * Dados de saída: Tempo de espera nas filas
-
+***
 
 ##  Diagrama de Casos de Uso
-***
+
 ![WhatsApp Image 2024-03-14 at 20 33 16](https://github.com/marappoli/MedicLine/assets/105222261/084a77c8-dc6e-4334-bc85-ed6b4afbd5a1)
 ***
+## Especificações de Casos de Uso
 
 ### UC - 01 | Realizar Login 🔖
 
