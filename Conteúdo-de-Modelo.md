@@ -60,17 +60,17 @@
 ##  Diagrama de Casos de Uso
 ***
 ![WhatsApp Image 2024-03-14 at 20 33 16](https://github.com/marappoli/MedicLine/assets/105222261/084a77c8-dc6e-4334-bc85-ed6b4afbd5a1)
-
+***
 
 ### UC - 01 | Realizar Login 🔖
 
-Ator Principal: Usuário
+**Ator Principal:** Usuário
 
-Pré-condições: O usuário ter cadastro no MedicLine
+**Pré-condições:** O usuário ter cadastro no MedicLine
 
-Pós-condições: Se as credenciais forem válidas, o usuário estará autenticado e poderá acessar as funcionalidades do aplicativo. Se as credenciais forem inválidas, o usuário terá a oportunidade de tentar fazer login novamente.
+**Pós-condições:** Se as credenciais forem válidas, o usuário estará autenticado e poderá acessar as funcionalidades do aplicativo. Se as credenciais forem inválidas, o usuário terá a oportunidade de tentar fazer login novamente.
 
-Fluxo Principal: 
+**Fluxo Principal: **
 1. O usuário abre o aplicativo MedicLine.
 2. O sistema exibe a tela de login.
 3. O usuário insere seu nome de usuário e senha nos campos apropriados.
@@ -78,8 +78,7 @@ Fluxo Principal:
 5. O sistema verifica as credenciais do usuário.
 6. Se as credenciais estiverem corretas, o sistema autentica o usuário e o redireciona para a tela principal do aplicativo.
 
-Fluxo Secundário: 
-
+**Fluxo Secundário: **
 6a. Se o usuário inserir credenciais inválidas:
 - O MedicLine exibe uma mensagem de erro informando ao usuário que as credenciais fornecidas estão incorretas.
 - O usuário tem a opção de tentar novamente ou redefinir a senha.
@@ -87,13 +86,13 @@ Fluxo Secundário:
 
 ### UC - 02 | Realizar Cadastro 🔖
 
-Ator Principal: Usuário
+**Ator Principal:** Usuário
 
-Pré-condições: O aplicativo MedicLine está instalado no dispositivo do usuário.
+**Pré-condições:** O aplicativo MedicLine está instalado no dispositivo do usuário.
 
-Pós-condições: Se o cadastro for bem-sucedido, o usuário terá uma conta criada no MedicLine e poderá fazer login no aplicativo. Se ocorrerem erros durante o cadastro, o usuário terá a oportunidade de corrigi-los e tentar novamente.
+**Pós-condições:** Se o cadastro for bem-sucedido, o usuário terá uma conta criada no MedicLine e poderá fazer login no aplicativo. Se ocorrerem erros durante o cadastro, o usuário terá a oportunidade de corrigi-los e tentar novamente.
 
-Fluxo Principal:
+**Fluxo Principal:**
 1. O usuário abre o aplicativo MedicLine.
 2. O sistema exibe a tela de cadastro.
 3. O usuário preenche os campos obrigatórios do formulário de cadastro, incluindo nome completo, endereço de e-mail, número de telefone, data de nascimento e senha desejada.
@@ -101,8 +100,7 @@ Fluxo Principal:
 5. O sistema verifica se todas as informações fornecidas estão corretas e válidas.
 6. Se os dados estiverem corretos, o sistema cria uma conta para o usuário e o redireciona para a tela de confirmação de cadastro.
 
-Fluxo Secundário: 
-
+**Fluxo Secundário: **
 6a. Se o usuário inserir informações inválidas:
 - O MedicLine exibe uma mensagem de erro informando ao usuário que algumas informações fornecidas são inválidas ou estão em um formato incorreto.
 - O usuário é solicitado a corrigir as informações incorretas.
@@ -111,13 +109,13 @@ Fluxo Secundário:
 
 ### UC - 03 | Consultar Hospitais Próximos 🔖
 
-Ator Principal: Usuário
+**Ator Principal:** Usuário
 
-Pré-condições: O usuário está autenticado no aplicativo MedicLine.
+**Pré-condições:** O usuário está autenticado no aplicativo MedicLine.
 
-Pós-condições: O usuário pode visualizar os hospitais próximos à sua localização atual no aplicativo MedicLine. O usuário pode acessar informações adicionais sobre cada hospital, conforme necessário.
+**Pós-condições:** O usuário pode visualizar os hospitais próximos à sua localização atual no aplicativo MedicLine. O usuário pode acessar informações adicionais sobre cada hospital, conforme necessário.
 
-Fluxo Principal: 
+**Fluxo Principal:** 
 1. O usuário abre o aplicativo MedicLine.
 2. O sistema exibe a tela principal do aplicativo.
 3. O usuário seleciona a opção de consulta de hospitais próximos.
@@ -126,20 +124,20 @@ Fluxo Principal:
 6. O usuário visualiza a lista de hospitais exibidos na tela.
 7. O usuário pode selecionar um hospital específico para ver mais detalhes, como endereço, informações de contato e serviços oferecidos.
 
-Fluxo Secundário: 
-
+**Fluxo Secundário: **
 5a. Se não houver hospitais próximos encontrados:
 - O MedicLine exibe uma mensagem informando ao usuário que não foram encontrados hospitais próximos na região.
 - O caso de uso é encerrado.
 
 ### UC - 04 | Consultar Tempo de Espera 🔖
 
-Ator Principal: Usuário
+**Ator Principal:** Usuário
 
-Pré-condições: O usuário está autenticado no aplicativo MedicLine e visualizou a lista de hospitais próximos.
+**Pré-condições:** O usuário está autenticado no aplicativo MedicLine e visualizou a lista de hospitais próximos.
 
-Pós-condições: O usuário pode acessar o tempo de espera estimado para consultas médicas, exames ou vacinas em um hospital específico no aplicativo MedicLine. O usuário pode usar essas informações para tomar uma decisão informada sobre onde buscar atendimento médico.
+**Pós-condições:** O usuário pode acessar o tempo de espera estimado para consultas médicas, exames ou vacinas em um hospital específico no aplicativo MedicLine. O usuário pode usar essas informações para tomar uma decisão informada sobre onde buscar atendimento médico.
 
+**Fluxo Principal:**
 1. O usuário abre o aplicativo MedicLine.
 2. O sistema exibe a tela principal do aplicativo.
 3. O usuário seleciona a opção de consulta de hospitais próximos e visualiza a lista de hospitais.
@@ -147,8 +145,7 @@ Pós-condições: O usuário pode acessar o tempo de espera estimado para consul
 5. O sistema exibe informações adicionais sobre o hospital, incluindo os serviços oferecidos e o tempo de espera estimado para consultas médicas, exames ou vacinas.
 5. O usuário visualiza o tempo de espera estimado para os serviços desejados.
 
-Fluxo Secundário: 
-
+**Fluxo Secundário: **
 5a. Se não houver informações disponíveis:
 - O MedicLine exibe uma mensagem informando ao usuário que não foram encontrados informações sobre o tempo do espera do hospital selecionado.
 - O caso de uso é encerrado.
