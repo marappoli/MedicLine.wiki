@@ -1,7 +1,3 @@
-## Plano de Projeto
-
-## Plano de GCS e GQS
-
 ## Especificações de requisitos
 
 ### Segurança de Acesso:
