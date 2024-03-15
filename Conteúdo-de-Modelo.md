@@ -71,7 +71,7 @@
 
 **Pós-condições:** Se as credenciais forem válidas, o usuário estará autenticado e poderá acessar as funcionalidades do aplicativo. Se as credenciais forem inválidas, o usuário terá a oportunidade de tentar fazer login novamente.
 
-**Fluxo Principal: **
+**Fluxo Principal:**
 1. O usuário abre o aplicativo MedicLine.
 2. O sistema exibe a tela de login.
 3. O usuário insere seu nome de usuário e senha nos campos apropriados.
@@ -79,8 +79,8 @@
 5. O sistema verifica as credenciais do usuário.
 6. Se as credenciais estiverem corretas, o sistema autentica o usuário e o redireciona para a tela principal do aplicativo.
 
-**Fluxo Secundário: **
-6a. Se o usuário inserir credenciais inválidas:
+**Fluxo Secundário:**
+- 6a. Se o usuário inserir credenciais inválidas:
 - O MedicLine exibe uma mensagem de erro informando ao usuário que as credenciais fornecidas estão incorretas.
 - O usuário tem a opção de tentar novamente ou redefinir a senha.
 - Se o usuário optar por tentar novamente: O fluxo de login é reiniciado a partir do passo 3.
@@ -101,8 +101,8 @@
 5. O sistema verifica se todas as informações fornecidas estão corretas e válidas.
 6. Se os dados estiverem corretos, o sistema cria uma conta para o usuário e o redireciona para a tela de confirmação de cadastro.
 
-**Fluxo Secundário: **
-6a. Se o usuário inserir informações inválidas:
+**Fluxo Secundário:**
+- 6a. Se o usuário inserir informações inválidas:
 - O MedicLine exibe uma mensagem de erro informando ao usuário que algumas informações fornecidas são inválidas ou estão em um formato incorreto.
 - O usuário é solicitado a corrigir as informações incorretas.
 - O fluxo de cadastro é interrompido até que todas as informações sejam corrigidas.
@@ -125,7 +125,7 @@
 6. O usuário visualiza a lista de hospitais exibidos na tela.
 7. O usuário pode selecionar um hospital específico para ver mais detalhes, como endereço, informações de contato e serviços oferecidos.
 
-**Fluxo Secundário: **
+**Fluxo Secundário:**
 5a. Se não houver hospitais próximos encontrados:
 - O MedicLine exibe uma mensagem informando ao usuário que não foram encontrados hospitais próximos na região.
 - O caso de uso é encerrado.
@@ -146,7 +146,7 @@
 5. O sistema exibe informações adicionais sobre o hospital, incluindo os serviços oferecidos e o tempo de espera estimado para consultas médicas, exames ou vacinas.
 5. O usuário visualiza o tempo de espera estimado para os serviços desejados.
 
-**Fluxo Secundário: **
+**Fluxo Secundário:**
 5a. Se não houver informações disponíveis:
 - O MedicLine exibe uma mensagem informando ao usuário que não foram encontrados informações sobre o tempo do espera do hospital selecionado.
 - O caso de uso é encerrado.
