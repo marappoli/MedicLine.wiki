@@ -126,7 +126,7 @@
 7. O usuário pode selecionar um hospital específico para ver mais detalhes, como endereço, informações de contato e serviços oferecidos.
 
 **Fluxo Secundário:**
-5a. Se não houver hospitais próximos encontrados:
+- 5a. Se não houver hospitais próximos encontrados:
 - O MedicLine exibe uma mensagem informando ao usuário que não foram encontrados hospitais próximos na região.
 - O caso de uso é encerrado.
 
@@ -147,6 +147,6 @@
 5. O usuário visualiza o tempo de espera estimado para os serviços desejados.
 
 **Fluxo Secundário:**
-5a. Se não houver informações disponíveis:
+- 5a. Se não houver informações disponíveis:
 - O MedicLine exibe uma mensagem informando ao usuário que não foram encontrados informações sobre o tempo do espera do hospital selecionado.
 - O caso de uso é encerrado.
