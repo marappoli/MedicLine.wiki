@@ -4,10 +4,75 @@
 ## Gestão de Configuração de Software
 
 ### Itens de Configuração (ICS)
+- ### Código fonte
 
--
--
--
+    **Autor:** Guilherme Vieira e Marcella Rappoli
+
+    **Descrição:** Refere-se aos arquivos que contêm a implementação do software em Javascript. Estes arquivos são a base do software, contendo todas as instruções necessárias para para compilar e construir o software.
+
+   **Responsável:** Guilherme Vieira
+  
+    **Versão: 1.0**
+    
+- ### Bibliotecas e Frameworks
+
+    **Autor:** Kenzo Sugai e Guilherme Vieira
+
+    **Descrição:** A integração de bibliotecas e frameworks em um projeto de software pode agilizar o processo de desenvolvimento, reduzir a necessidade de escrever código do zero e aprimorar a qualidade e a consistência do código resultante. Esse método também permite aproveitar soluções já testadas e otimizadas, contribuindo para um desenvolvimento mais eficiente e confiável do sistema. Utilizaremos o React que nos permite componentização e renderização eficientes, além de possuir abordagem declarativa e comunidade ativa.
+
+    **Responsável:** Guilherme Vieira
+    
+   **Versão: 1.0**
+    
+- ### Casos de teste
+
+    **Autor:** Amanda Pollo e Kenzo Sugai
+
+    **Descrição:** São conjuntos de entradas, condições de execução e resultados esperados que são usados para testar o software. Os casos de teste ajudam a garantir que o software atenda aos requisitos especificados e funcione corretamente em diferentes situações. Realizaremos testes de integração com os hospitais, testes de sistema e testes de aceitação do usuário.
+
+    **Responsável:** Amanda Pollo    
+ 
+    **Versão: 1.0**
+    
+- ### Documentação do algoritmo
+
+    **Autor:** Kenzo Sugai
+
+    **Descrição:** É um documento que contextualiza todo o funcionamento do código fonte, tanto os conceitos estruturais como também suas dependência externas. Utilizaremos ele para documentar todo o processo de criação e desenvolvimento do projeto.
+
+    **Responsável:** Kenzo Sugai 
+    
+    **Versão:**1.0
+    
+- ### Documentação do projeto
+
+    **Autor:** Amanda Pollo e Marcella Rappoli
+
+    **Descrição:** É a documentação que descreve a estrutura, funcionalidades, requisitos e outras informações relevantes sobre o projeto de software como um todo. Ela fornece uma visão geral do projeto e é útil para desenvolvedores, gerentes de projeto e outras partes interessadas entenderem o contexto e os objetivos do software. Estamos utilizando a Wiki do GitHub para documentar as informações elaboradas durante o projeto.
+
+    **Responsável:** Marcella Rappoli
+   
+    **Versão:** 1.0
+
+- ### Projeto de arquitetura
+    
+    **Autor:** Kenzo Sugai e Marcella Rappoli
+
+    **Descrição:** Refere-se aos documentos que descrevem a arquitetura de software do projeto, incluindo a diagramação da estrutura de componentes, as relações entre eles, as decisões arquiteturais tomadas e outras informações relevantes. O projeto de arquitetura é fundamental para garantir a consistência, escalabilidade e manutenibilidade do software.
+
+    **Responsável:** Kenzo Sugai
+   
+    **Versão:** 1.0
+    
+
+- ### Projeto de dados
+
+    **Autor:** Amanda Pollo e Guilherme Vieira
+    Refere-se ao design e à estrutura dos dados utilizados pelo software. Isso inclui a definição de bancos de dados, esquemas de banco de dados, modelos de dados, entre outros artefatos relacionados aos dados manipulados pelo sistema. O projeto de dados é crucial para garantir a integridade, segurança e eficiência na manipulação de dados pelo software. Utilizaremos o Oracle DB devido à sua alta performance, segurança robusta e recursos avançados de escalabilidade.
+
+    **Responsável:** Amanda Pollo
+   
+    **Versão:** 1.0
 
 ### Sistema de Gestão de Configuração
 
@@ -23,9 +88,7 @@
 
 ### Controle de Alterações
 
--
--
--
+No nosso projeto, usamos o GitHub para controlar a versão da wiki, onde armazenamos e gerenciamos toda a documentação, incluindo manuais, guias e especificações técnicas. O GitHub oferece vantagens como registro de alterações para rastreabilidade, colaboração eficiente entre membros da equipe, revisão de código para garantir qualidade, e controle de acesso para segurança dos dados. Essa abordagem promove transparência, agilidade e integridade na gestão da documentação do projeto.
 
 ### Controle de Versão
 
