@@ -186,3 +186,5 @@
    - Banco de dados robusto e escalável para armazenar informações sobre hospitais, filas de espera, usuários e outras informações relevantes;
    - Uso de técnicas de otimização de banco de dados para garantir recuperação rápida de informações e consultas eficientes.
 
+***10. Reusabilidade***
+   - Capacidade de reutilização do serviço em qualquer situação necessária para o usuário.
