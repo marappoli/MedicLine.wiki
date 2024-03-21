@@ -136,15 +136,15 @@
 
 **Pré-condições:** O usuário está autenticado no aplicativo MedicLine e visualizou a lista de hospitais próximos.
 
-**Pós-condições:** O usuário pode acessar o tempo de espera estimado para consultas médicas, exames ou vacinas em um hospital específico no aplicativo MedicLine. O usuário pode usar essas informações para tomar uma decisão informada sobre onde buscar atendimento médico.
+**Pós-condições:** O usuário pode acessar o tempo de espera estimado para pronto atendimento em um hospital específico no aplicativo MedicLine. O usuário pode usar essas informações para tomar uma decisão informada sobre onde buscar atendimento médico.
 
 **Fluxo Principal:**
 1. O usuário abre o aplicativo MedicLine.
 2. O sistema exibe a tela principal do aplicativo.
 3. O usuário seleciona a opção de consulta de hospitais próximos e visualiza a lista de hospitais.
 4. O usuário seleciona um hospital específico da lista para ver mais detalhes.
-5. O sistema exibe informações adicionais sobre o hospital, incluindo os serviços oferecidos e o tempo de espera estimado para consultas médicas, exames ou vacinas.
-5. O usuário visualiza o tempo de espera estimado para os serviços desejados.
+5. O sistema exibe informações adicionais sobre o hospital, incluindo os serviços oferecidos e o tempo de espera atual.
+
 
 **Fluxo Secundário:**
 - 5a. Se não houver informações disponíveis:
