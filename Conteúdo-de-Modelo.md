@@ -163,10 +163,10 @@
    - Capacidade de suportar picos de tráfego, como durante emergências de saúde pública, mantendo o tempo de resposta aceitável.
 
 ***3. Escalabilidade***
-   - O sistema deve ter a capacidade de aumentar a capacidade do sistema para lidar com um aumento repentino no número de usuários sem diminuição significativa do desempenho.
+   - O sistema deve ser capaz de aumentar sua capacidade para lidar com um aumento repentino no número de usuários sem diminuição significativa do desempenho.
 
 ***4. Disponibilidade***
-   - Disponibilidade de serviço de pelo menos 100% do tempo.
+   - Disponibilidade de serviço 100% do tempo.
 
 ***5. Confiabilidade***
    - Mínimo de 99% de precisão nas informações sobre filas de espera e disponibilidade de hospitais;
