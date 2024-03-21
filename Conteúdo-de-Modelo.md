@@ -154,20 +154,35 @@
 
 ## Requisitos Não Funcionais
 
-### Segurança de Acesso:
-- Implementação de um sistema de autenticação robusto, como login e senha, autenticação de dois fatores ou biometria, para verificar a identidade dos usuários.
-- Apenas o sistema tem acesso a informações dos usuários
+***1. Segurança***
+   - Apenas a MedicLine tera acesso a informações de login dos usuários;
+   - Apenas os hospitais terão acesso a informações sensiveis dos pacientes.
 
-### Desempenho:
-- Otimização do tempo de resposta da aplicação para garantir que as consultas de busca e atualizações de dados sejam processadas rapidamente.
+***2. Desempenho***
+   - Tempo de resposta máximo de 2 segundos para consultas de informações de fila e hospitais;
+   - Capacidade de suportar picos de tráfego, como durante emergências de saúde pública, mantendo o tempo de resposta aceitável.
 
-### Integridade de Dados:
-- Implementação de mecanismos de validação de dados para garantir que apenas informações válidas e corretas sejam aceitas pela aplicação.
-- Utilização de transações seguras e atomizadas para operações de banco de dados, garantindo que as atualizações de dados sejam realizadas de forma consistente e segura.
-- Implementação de backups regulares dos dados da aplicação para garantir a disponibilidade e a recuperação de dados em caso de falha do sistema ou perda de dados.
+***3. Escalabilidade***
+   - O sistema deve ter a capacidade de aumentar a capacidade do sistema para lidar com um aumento repentino no número de usuários sem diminuição significativa do desempenho.
 
-### Interoperabilidade:
-- Implementação de mecanismos de autenticação e autorização seguros para garantir que apenas sistemas autorizados possam acessar e trocar informações com a aplicação MedicLine.
+***4. Disponibilidade***
+   - Disponibilidade de serviço de pelo menos 100% do tempo.
 
-### Usabilidade:
-- Testes de usabilidade com usuários reais para identificar e corrigir problemas de usabilidade, garantindo que a aplicação seja acessível e fácil de usar para todos os usuários.
+***5. Confiabilidade***
+   - Mínimo de 99% de precisão nas informações sobre filas de espera e disponibilidade de hospitais;
+   - Implementação de mecanismos de monitoramento de sistema para identificar e corrigir rapidamente quaisquer falhas ou problemas.
+
+***6. Compatibilidade***
+   - Compatibilidade com uma variedade de sistemas operacionais móveis, incluindo iOS e Android, em várias versões;
+   - Suporte para diferentes tamanhos de tela e resoluções em dispositivos móveis.
+
+***7. Usabilidade***
+   - Interface intuitiva e de fácil navegação, com recursos de busca e filtragem claros para os usuários.
+
+***8. Interoperabilidade***
+   - Capacidade de integração com os sistemas dos hospitais para obter informações em tempo real sobre as filas de espera.
+
+***9. Banco de Dados***
+   - Banco de dados robusto e escalável para armazenar informações sobre hospitais, filas de espera, usuários e outras informações relevantes;
+   - Uso de técnicas de otimização de banco de dados para garantir recuperação rápida de informações e consultas eficientes.
+
