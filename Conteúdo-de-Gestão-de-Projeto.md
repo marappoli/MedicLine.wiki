@@ -1,5 +1,6 @@
 ## Modelo Canvas
-[MEDICLINE.pdf](https://github.com/marappoli/MedicLine/files/14732083/MEDICLINE.pdf)
+
+![MEDICLINE](https://github.com/marappoli/MedicLine/assets/88863957/fa6ccc44-75b5-4644-9602-ca2d7d4a16a9)
 
 ## Gestão de Configuração de Software
 
