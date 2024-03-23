@@ -57,7 +57,7 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 
 ***
 
-## História do Usuário
+## Backlog do Produto
 
 | ID | Descrição | Funcionalidade |
 | :-: | :-: | :-: |
@@ -66,8 +66,7 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 | H3 | Como usuário, quero poder consultar os hospitais próximos à minha localização. | Consultar hospitais próximos |
 | H4 | Como usuário, quero poder consultar o tempo de espera para consultas médicas em hospitais específicos. | Consultar tempo de espera | 
 
-## Produtos de Backlog
-
+## Backlog do Produto Inicial
 | ID | Funcionalidade | Prioridades |
 | :-: | :-: | :-: |
 | 1 | Realizar Login | Média |
