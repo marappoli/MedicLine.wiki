@@ -59,6 +59,13 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 
 ## Backlog
 
+| ID | Funcionalidade | Prioridades |
+| :-: | :-: | :-: |
+| 1 | Realizar Login | Média |
+| 2 | Realizar Cadastro | Média |
+| 3 | Consultar hospitais próximos | Muito Alta |
+| 4 | Consultar tempo de espera | Muito Alta |
+
 ***
 
 ## Referências
