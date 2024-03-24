@@ -26,3 +26,22 @@
 - Ao selecionar um hospital específico, devo ser capaz de visualizar o tempo de espera estimado para consultas médicas oferecidos nesse hospital.
 - As informações de tempo de espera devem ser atualizadas regularmente para refletir a situação atual.
 - Se o tempo de espera para um serviço específico não estiver disponível no momento, devo receber uma mensagem informando que as informações não estão disponíveis.
+
+***
+
+## Backlog do Produto
+
+| ID | Descrição | Funcionalidade |
+| :-: | :-: | :-: |
+| H1 | Como usuário, quero poder fazer login na aplicação para acessar informações personalizadas. | Realizar Login |
+| H2 | Como usuário, quero poder me cadastrar na aplicação para obter acesso personalizado aos recursos. | Realizar Cadastro |
+| H3 | Como usuário, quero poder consultar os hospitais próximos à minha localização. | Consultar hospitais próximos |
+| H4 | Como usuário, quero poder consultar o tempo de espera para consultas médicas em hospitais específicos. | Consultar tempo de espera | 
+
+## Backlog do Produto Inicial
+| ID | Funcionalidade | Prioridades |
+| :-: | :-: | :-: |
+| 1 | Realizar Login | Média |
+| 2 | Realizar Cadastro | Média |
+| 3 | Consultar hospitais próximos | Muito Alta |
+| 4 | Consultar tempo de espera | Muito Alta |
