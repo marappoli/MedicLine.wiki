@@ -57,25 +57,6 @@ Nos dias de hoje, a eficiência no acesso aos serviços de saúde é uma preocup
 
 ***
 
-## Backlog do Produto
-
-| ID | Descrição | Funcionalidade |
-| :-: | :-: | :-: |
-| H1 | Como usuário, quero poder fazer login na aplicação para acessar informações personalizadas. | Realizar Login |
-| H2 | Como usuário, quero poder me cadastrar na aplicação para obter acesso personalizado aos recursos. | Realizar Cadastro |
-| H3 | Como usuário, quero poder consultar os hospitais próximos à minha localização. | Consultar hospitais próximos |
-| H4 | Como usuário, quero poder consultar o tempo de espera para consultas médicas em hospitais específicos. | Consultar tempo de espera | 
-
-## Backlog do Produto Inicial
-| ID | Funcionalidade | Prioridades |
-| :-: | :-: | :-: |
-| 1 | Realizar Login | Média |
-| 2 | Realizar Cadastro | Média |
-| 3 | Consultar hospitais próximos | Muito Alta |
-| 4 | Consultar tempo de espera | Muito Alta |
-
-***
-
 ## Referências
 
 [Reclamação Filas de Hospitais](https://www.cnnbrasil.com.br/saude/fila-de-espera-e-a-principal-reclamacao-de-pacientes-do-sus-em-sp-diz-pesquisa/)
