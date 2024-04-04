@@ -1,6 +1,39 @@
-| ID | Descrição | Funcionalidade |
-| :-: | :-: | :-: |
-| H1 | Como usuário, quero poder fazer login na aplicação para acessar informações personalizadas. | Realizar Login |
-| H2 | Como usuário, quero poder me cadastrar na aplicação para obter acesso personalizado aos recursos. | Realizar Cadastro |
-| H3 | Como usuário, quero poder consultar os hospitais próximos à minha localização. | Consultar hospitais próximos |
-| H4 | Como usuário, quero poder consultar o tempo de espera para consultas médicas em hospitais específicos. | Consultar tempo de espera | 
+## Operações Candidatas - To Be
+
+| Operações Candidata do Modelo To Be |
+| :-: |
+| Obter informações do Paciente |
+| Inserir Paciente |
+| Obter Hospitais próximos |
+| Obter tempo de espera |
+
+***
+
+## Operações Candidatas - Casos de Uso
+
+| Operações Candidata do Modelo de Casos de Uso |
+| :-: |
+| Verificar as credenciais do Paciente |
+| Autenticar o Paciente e redirecionar para a tela principal do aplicativo |
+| Exibir uma mensagem de erro informando que as credenciais fornecidas estão incorretas |
+| Exibir a tela de cadastro |
+| Verificar as informações fornecidas estão corretas |
+| Criar uma conta para o Paciente e redirecionar para a tela de confirmação de cadastro |
+| Exibir uma mensagem de erro informando que algumas informações fornecidas são inválidas |
+| Exibir a tela principal do aplicativo |
+| Obter a localização atual do Paciente |
+| Buscar a lista os hospitais próximos |
+| Exibir uma mensagem informando que não foram encontrados hospitais próximos. |
+| Exibir a tela principal do aplicativo. |
+| Exibir informações adicionais sobre o hospital. |
+| Exibir uma mensagem informando que não foram encontrados informações sobre o tempo do espera. |
+
+## Operações Candidatas do Projeto
+
+| Operações Candidatas |
+| :-: |
+|  |
+|  |
+|  |
+|  |
+ 
