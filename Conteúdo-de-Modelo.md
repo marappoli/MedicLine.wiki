@@ -112,6 +112,7 @@
 ### UC - 03 | Consultar Hospitais Próximos 🔖
 
 **Ator Principal:** Usuário
+**Ator Secundário:** Sistema dos Hospitais
 
 **Pré-condições:** O usuário está autenticado no aplicativo MedicLine.
 
@@ -124,7 +125,8 @@
 4. O sistema obtém a localização atual do usuário usando os recursos de geolocalização do dispositivo.
 5. O sistema busca e lista os hospitais próximos à localização do usuário.
 6. O usuário visualiza a lista de hospitais exibidos na tela.
-7. O usuário pode selecionar um hospital específico para ver mais detalhes, como endereço, informações de contato e serviços oferecidos.
+7. O Sistema dos hospitais envia os dados para o sistema do MedicLine
+8. O usuário pode selecionar um hospital específico para ver mais detalhes, como endereço, informações de contato e serviços oferecidos.
 
 **Fluxo Secundário:**
 - 5a. Se não houver hospitais próximos encontrados:
@@ -134,6 +136,7 @@
 ### UC - 04 | Consultar Tempo de Espera 🔖
 
 **Ator Principal:** Usuário
+**Ator Secundário:** Sistema dos Hospitais
 
 **Pré-condições:** O usuário está autenticado no aplicativo MedicLine e visualizou a lista de hospitais próximos.
 
@@ -144,8 +147,8 @@
 2. O sistema exibe a tela principal do aplicativo.
 3. O usuário seleciona a opção de consulta de hospitais próximos e visualiza a lista de hospitais.
 4. O usuário seleciona um hospital específico da lista para ver mais detalhes.
-5. O sistema exibe informações adicionais sobre o hospital, incluindo os serviços oferecidos e o tempo de espera atual.
-
+5. O Sistema dos hospitais envia os dados atuais do hospital para o Sistema do MedicLine.
+6. O sistema exibe informações adicionais sobre o hospital, incluindo os serviços oferecidos e o tempo de espera atual.
 
 **Fluxo Secundário:**
 - 5a. Se não houver informações disponíveis:
