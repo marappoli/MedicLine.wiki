@@ -32,8 +32,11 @@
 
 | Operações Candidatas |
 | :-: |
-|  |
-|  |
-|  |
-|  |
+| Autenticar o Paciente |
+| Exibir uma mensagem |
+| Obter a localização atual do Paciente |
+| Obter informações do Paciente |
+| Inserir Paciente |
+| Obter Hospitais próximos |
+| Obter tempo de espera |
  
