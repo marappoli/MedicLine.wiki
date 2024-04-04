@@ -59,7 +59,8 @@
 
 ##  Diagrama de Casos de Uso
 
-![WhatsApp Image 2024-03-14 at 20 33 16](https://github.com/marappoli/MedicLine/assets/105222261/084a77c8-dc6e-4334-bc85-ed6b4afbd5a1)
+![image](https://github.com/marappoli/MedicLine/assets/79611160/ad1c3069-b972-4cf8-8a6e-f3019975e694)
+
 ***
 ## Especificações de Casos de Uso
 
