@@ -93,6 +93,7 @@ No nosso projeto, usamos o GitHub para controlar a versão da wiki, onde armazen
 
 ### Controle de Versão
 
+
 ## Estimativa baseada em Pontos de UC
 
 | UC  | Tipo de interação | Regras de Negócio | Entidades | Tipos de Manipulação | Total de PNAs | Coeficiente | PA | DA | PUC |
@@ -103,6 +104,21 @@ No nosso projeto, usamos o GitHub para controlar a versão da wiki, onde armazen
 | UC04: Consultar tempo de espera | 2 | 2 | 2 | 4 | 10 | 1 | 10 | 23 | 6.4 |
 
 **Total de PUC =** 21.1
+
+### Descrições
+
+**UC01: Realizar Login**:<br>
+* **Tipo de Interação:** Humano - Interface Gráfica
+* **Regras de Negocio:** 
+* **Entidade:** Paciente
+* **Tipo de Manipulação:** Leitura
+
+**UC02: Realizar Cadastro**:<br>
+* **Tipo de Interação:** 
+* **Regras de Negocio:**
+* **Entidade:** 
+* **Tipo de Manipulação:** 
+
 
 ### Esforço, prazo e custo do projeto
 
