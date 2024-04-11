@@ -34,9 +34,9 @@
 | :-: | :-: |
 | Autenticar o Paciente | Utilitário |
 | Exibir uma mensagem | Utilitário |
-| Obter a localização atual do Paciente | Entidade |
-| Obter informações do Paciente | Entidade |
+| Obter a localização atual do Paciente | Tarefa |
+| Obter informações do Paciente | Tarefa |
 | Inserir Paciente | Entidade |
-| Obter Hospitais próximos | Entidade |
-| Obter tempo de espera | Entidade |
+| Obter Hospitais próximos | Tarefa |
+| Obter tempo de espera | Tarefa |
  
