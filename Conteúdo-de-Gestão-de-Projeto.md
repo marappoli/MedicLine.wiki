@@ -75,18 +75,6 @@
    
     **Versão:** 1.0
 
-### Sistema de Gestão de Configuração
-
--
--
--
-
-### Basilines
-
--
--
--
-
 ### Controle de Alterações
 
 No nosso projeto, usamos o GitHub para controlar a versão da wiki, onde armazenamos e gerenciamos toda a documentação, incluindo manuais, guias e especificações técnicas. O GitHub oferece vantagens como registro de alterações para rastreabilidade, colaboração eficiente entre membros da equipe, revisão de código para garantir qualidade, e controle de acesso para segurança dos dados. Essa abordagem promove transparência, agilidade e integridade na gestão da documentação do projeto.
@@ -109,15 +97,27 @@ No nosso projeto, usamos o GitHub para controlar a versão da wiki, onde armazen
 
 **UC01: Realizar Login**:<br>
 * **Tipo de Interação:** Humano - Interface Gráfica
-* **Regras de Negocio:** 
+* **Regras de Negocio:** Validação de credenciais, autenticação de usuário
 * **Entidade:** Paciente
 * **Tipo de Manipulação:** Leitura
 
 **UC02: Realizar Cadastro**:<br>
-* **Tipo de Interação:** 
-* **Regras de Negocio:**
-* **Entidade:** 
-* **Tipo de Manipulação:** 
+* **Tipo de Interação:** Humano - Interface Gráfica
+* **Regras de Negocio:** Validação de informações de cadastro, criação de conta
+* **Entidade:** Paciente
+* **Tipo de Manipulação:** Leitura
+
+**UC03: Consultar hospitais próximos**:<br>
+* **Tipo de Interação:** Humano - Interface Gráfica
+* **Regras de Negocio:** Geolocalização, busca de hospitais próximos
+* **Entidade:** Paciente
+* **Tipo de Manipulação:** Leitura 
+
+**UC04: Consultar tempo de espera**:<br>
+* **Tipo de Interação:** Humano - Interface Gráfica
+* **Regras de Negocio:** Obtenção de informações em tempo real, apresentação de tempo de espera
+* **Entidade:** Paciente
+* **Tipo de Manipulação:** Leitura
 
 
 ### Esforço, prazo e custo do projeto
