@@ -30,13 +30,13 @@
 
 ## Operações Candidatas do Projeto
 
-| Operações Candidatas | Tipo de Serviço |
-| :-: | :-: |
-| Autenticar o Paciente | Utilitário |
-| Exibir uma mensagem | Utilitário |
-| Obter a localização atual do Paciente | Tarefa |
-| Obter informações do Paciente | Tarefa |
-| Inserir Paciente | Entidade |
-| Obter Hospitais próximos | Tarefa |
-| Obter tempo de espera | Tarefa |
+| Operações Candidatas | Tipo de Serviço | Cenário de Reuso |
+| :-: | :-: | :-: |
+| Autenticar o Paciente | Utilitário | Operação realizada por serviço |
+| Exibir uma mensagem | Utilitário | Operação não existente |
+| Obter a localização atual do Paciente | Tarefa | Operação realizada por um serviço |
+| Obter informações do Paciente | Tarefa | Operação não existente |
+| Inserir Paciente | Entidade | Operação não existente |
+| Obter Hospitais próximos | Tarefa | Operação realizada por um serviço |
+| Obter tempo de espera | Tarefa | Operação não existente |
  
