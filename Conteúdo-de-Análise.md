@@ -30,13 +30,13 @@
 
 ## Operações Candidatas do Projeto
 
-| Operações Candidatas |
-| :-: |
-| Autenticar o Paciente |
-| Exibir uma mensagem |
-| Obter a localização atual do Paciente |
-| Obter informações do Paciente |
-| Inserir Paciente |
-| Obter Hospitais próximos |
-| Obter tempo de espera |
+| Operações Candidatas | Tipo de Serviço |
+| :-: | :-: |
+| Autenticar o Paciente | Utilitário |
+| Exibir uma mensagem | Utilitário |
+| Obter a localização atual do Paciente | Entidade |
+| Obter informações do Paciente | Entidade |
+| Inserir Paciente | Entidade |
+| Obter Hospitais próximos | Entidade |
+| Obter tempo de espera | Entidade |
  
