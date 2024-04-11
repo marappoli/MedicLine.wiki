@@ -105,18 +105,18 @@ No nosso projeto, usamos o GitHub para controlar a versão da wiki, onde armazen
 * **Tipo de Interação:** Humano - Interface Gráfica
 * **Regras de Negocio:** Validação de informações de cadastro, criação de conta
 * **Entidade:** Paciente
-* **Tipo de Manipulação:** Leitura
+* **Tipo de Manipulação:** Criação
 
 **UC03: Consultar hospitais próximos**:<br>
 * **Tipo de Interação:** Humano - Interface Gráfica
 * **Regras de Negocio:** Geolocalização, busca de hospitais próximos
-* **Entidade:** Paciente
+* **Entidade:** Hospital
 * **Tipo de Manipulação:** Leitura 
 
 **UC04: Consultar tempo de espera**:<br>
 * **Tipo de Interação:** Humano - Interface Gráfica
 * **Regras de Negocio:** Obtenção de informações em tempo real, apresentação de tempo de espera
-* **Entidade:** Paciente
+* **Entidade:** Senha
 * **Tipo de Manipulação:** Leitura
 
 
