@@ -4,7 +4,7 @@
 | :-: | :-: | :-: | :-: | :-: | :-: |
 | RISK1 | Hospitais não fornecem os dados | Pessoas (Mercado) | Baixa | Alto | Média |
 | RISK2 | Equipe inexperiente em Gestão de Projetos | Pessoas (Equipe) | Média | Médio | Média |
-| RISK3 | Cliente  | Pessoas | - | - | - |
+| RISK3 | Falta de Feedback da parte do Cliente  | Pessoas | Baixa | Alto | Média |
 | RISK4 | Atraso de cronograma | Projeto (Cronograma) | Baixa | Alto | Média |
 | RISK5 | Imprecisão dos dados de localização | Projeto (Requisitos) | Baixa | Alto | Média |
 | RISK6 | Falta de organização da gestão de configuração de software | Projeto (Processo) | Baixa | Média | Baixo |
@@ -17,8 +17,8 @@
 | ID | Risco | Plano de Mitigação | Plano de Contingência | Status |
 | :-: | :-: | :-: | :-: | :-: |
 | RISK1 | Hospitais não fornecem os dados | Reunião com o Hospital para analisar o motivo de não-compartilhamento de dados | Os próprios pacientes informarem o tempo de espera (Tornar uma aplicação coletiva) | Em andamento |
-| RISK2 | Equipe inexperiente em Gestão de Projetos | Fornecer cursos, reuniões diárias de alinhamento (Dailys) | Busca por pessoas mais experientes | Finalizada |
-| RISK3 |  | - | - | - |
+| RISK2 | Equipe inexperiente em Gestão de Projetos | Fornecer cursos, reuniões diárias de alinhamento (Dailys) | Busca por pessoas mais experientes | Em andamento |
+| RISK3 | Falta de Feedback da parte do Cliente | Reunião de alinhamento com o Cliente | Cobrar Feedbacks | Em andamento |
 | RISK4 | Atraso de Cronograma | Realocamento das tarefas | Reorganização do cronograma | Em andamento |
 | RISK5 | Imprecisão dos dados de localização | Testar a API | Pesquisar uma API mais apropriada | Em andamento |
 | RISK6 | Falta de organização da gestão de configuração de software | Reuniões diárias de alinhamento (Dailys) | Reestruturção interna do Projeto | Finalizada |
