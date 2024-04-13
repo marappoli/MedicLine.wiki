@@ -13,5 +13,6 @@
 * [📑Conteúdo de Análise](https://github.com/marappoli/MedicLine/wiki/Conte%C3%BAdo-de-An%C3%A1lise)
 * [📝Escopo do Projeto](https://github.com/marappoli/MedicLine/wiki/Escopo-do-Projeto)
 * [📁Documentos](https://github.com/marappoli/MedicLine/wiki/Documentos)
+* [Gestão de Riscos](https://github.com/marappoli/MedicLine/wiki/Gest%C3%A3o-de-Riscos)
 ***
 
