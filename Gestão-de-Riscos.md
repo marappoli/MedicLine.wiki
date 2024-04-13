@@ -6,7 +6,7 @@
 | RISK2 | Equipe inexperiente em Gestão de Projetos | Pessoas (Equipe) | Média | Médio | Média | Busca por pessoas mais experientes | Fornecer cursos, reuniões diárias de alinhamento (Dailys) | 
 | RISK3 |  | Pessoas | - | - | - | - | - |
 | RISK4 | Atraso de cronograma | Projeto | Baixa | Alto | Média | Realocamento das tarefas | Reorganização do cronograma |
-| RISK5 | Alto orçamento de Banco de Dados | Projeto | Média | Alto | Média | Redução de despesa em outras áreas do projeto |
+| RISK5 |  |  |  |  |  |  |
 | RISK6 |  | Projeto | - | - | - | - |
 | RISK7 | Incompatibilidade da integração de Frameworks | Tecnologia | Média | Alto | Alta | Ajustar nós mesmos a compatibilidade | Pesquisa de novas aplicações | 
 | RISK8 | Falta de conhecimento nas APIs (Ex: Google Maps API) | Tecnologia | Alta | Médio | Alta | Estudo sobre as APIs em questão | Mudança para uma API mais familiar |
