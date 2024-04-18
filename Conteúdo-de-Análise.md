@@ -34,8 +34,8 @@
 | :-: | :-: | :-: |
 | Autenticar o Paciente | Utilitário | Operação realizada por serviço |
 | Exibir uma mensagem | Utilitário | Operação não existente |
-| Obter a localização atual do Paciente | Tarefa | Operação realizada por um serviço |
-| Obter informações do Paciente | Tarefa | Operação não existente |
+| Obter a localização atual do Paciente | Utilitário | Operação realizada por um serviço |
+| Obter informações do Paciente | Entidade| Operação não existente |
 | Inserir Paciente | Entidade | Operação realizada parcialmente por um serviço |
 | Obter Hospitais próximos | Tarefa | Operação realizada por um serviço |
 | Obter tempo de espera | Tarefa | Operação não existente |
