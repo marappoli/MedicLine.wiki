@@ -123,7 +123,7 @@ No nosso projeto, usamos o GitHub para controlar a versão da wiki, onde armazen
 ### Esforço, prazo e custo do projeto
 
 **Esforço:** 422 horas <br>
-**Prazo:** 18 dias <br>
+**Prazo:** 20 dias <br>
 **Custo do projeto:** R$44.800,00 
 
 
