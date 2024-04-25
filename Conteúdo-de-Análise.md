@@ -39,4 +39,8 @@
 | Inserir Paciente | Entidade | Operação realizada parcialmente por um serviço |
 | Obter Hospitais próximos | Tarefa | Operação realizada por um serviço |
 | Obter tempo de espera | Tarefa | Operação não existente |
+
+## Serviços
+
+(inserir aqui)
  
