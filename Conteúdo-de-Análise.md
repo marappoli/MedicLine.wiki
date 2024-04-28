@@ -42,4 +42,9 @@
 
 ## Serviços, Mensagens e Interfaces
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/3725aa5b-ac03-4b21-8718-c16eda8227f2)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/75b697cb-b46f-4718-9b50-681e1c722892)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/8e3bd953-efb1-4838-8081-57f3db6b9bf4)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/03ea9875-eeab-4260-9ff7-01126b757ada)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/7c94d355-02c6-4186-8e4e-05ce64a829e3)
+
  
