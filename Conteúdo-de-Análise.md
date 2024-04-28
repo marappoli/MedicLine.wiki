@@ -40,7 +40,6 @@
 | Obter Hospitais próximos | Tarefa | Operação realizada por um serviço |
 | Obter tempo de espera | Tarefa | Operação não existente |
 
-## Serviços
-
-(inserir aqui)
+## Serviços, Mensagens e Interfaces
+![image](https://github.com/marappoli/MedicLine/assets/89867844/3725aa5b-ac03-4b21-8718-c16eda8227f2)
  
