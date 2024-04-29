@@ -41,10 +41,10 @@
 | Obter tempo de espera | Tarefa | Operação não existente |
 
 ## Serviços, Mensagens e Interfaces
-![image](https://github.com/marappoli/MedicLine/assets/89867844/3725aa5b-ac03-4b21-8718-c16eda8227f2)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/5e246298-5d09-4e03-951b-5e5e00a8a3dd)
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/75b697cb-b46f-4718-9b50-681e1c722892)
-![image](https://github.com/marappoli/MedicLine/assets/89867844/8e3bd953-efb1-4838-8081-57f3db6b9bf4)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/eb45fae5-9a62-49a4-b240-d761829467e8)
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/03ea9875-eeab-4260-9ff7-01126b757ada)
-![image](https://github.com/marappoli/MedicLine/assets/89867844/7c94d355-02c6-4186-8e4e-05ce64a829e3)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/9516454e-1ead-4fd8-a2f3-2f565a6d6879)
 
  
