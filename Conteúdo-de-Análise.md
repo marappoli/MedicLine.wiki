@@ -40,11 +40,12 @@
 | Obter Hospitais próximos | Tarefa | Operação realizada por um serviço |
 | Obter tempo de espera | Tarefa | Operação não existente |
 
-## Serviços, Mensagens e Interfaces
-![image](https://github.com/marappoli/MedicLine/assets/89867844/5e246298-5d09-4e03-951b-5e5e00a8a3dd)
-![image](https://github.com/marappoli/MedicLine/assets/89867844/75b697cb-b46f-4718-9b50-681e1c722892)
-![image](https://github.com/marappoli/MedicLine/assets/89867844/eb45fae5-9a62-49a4-b240-d761829467e8)
-![image](https://github.com/marappoli/MedicLine/assets/89867844/03ea9875-eeab-4260-9ff7-01126b757ada)
-![image](https://github.com/marappoli/MedicLine/assets/89867844/9516454e-1ead-4fd8-a2f3-2f565a6d6879)
+## Serviços
+![image](https://github.com/marappoli/MedicLine/assets/89867844/182bda6d-2a08-488c-af55-01a89da071c4)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/53ce8bc1-10d9-48af-9199-289dc7318c19)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/299ef883-4737-489c-9e7e-a39bcbbd3fe4)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/e6226ff1-1f1d-41f7-b8f7-fe1dad31b0a0)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/5a0c33f4-6e84-45d0-8bfe-e9eb0d8bf0f3)
+
 
  
