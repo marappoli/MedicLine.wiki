@@ -1,15 +1,3 @@
-## Esquemas de Mensagens dos Serviços
-
-(inserir aqui)
-
-***
-
-##  Interfaces dos Serviços
-
-(inserir aqui)
-
-***
-
 ## Políticas e SLA's das Operações dos Serviços
 
 ### Serviço Autenticar:
@@ -49,6 +37,7 @@
 
 ## Diagramas de Classe
 
-(inserir aqui)
+![image](https://github.com/marappoli/MedicLine/assets/105222261/061335d9-b807-41c6-9500-73b9c5a8d889)
+
 
 ***
