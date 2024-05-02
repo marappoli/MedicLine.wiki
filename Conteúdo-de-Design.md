@@ -39,6 +39,14 @@
 
 ***
 
+## Mensagens e Interfaces
+![image](https://github.com/marappoli/MedicLine/assets/89867844/6e964a19-5c93-47c1-8fa1-647032e6de92)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/6f0425e0-1f1c-4467-abb4-c4130f1cc1cf)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/7ad6c9d4-e8c4-458d-b78f-bbfcc6c25824)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/e99fd230-bd25-4eb1-9250-5a91776e4c4e)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/544cfaec-63de-4a1a-8d9c-89a5f3e070f9)
+
+
 ## Diagramas de Classe
 
 (inserir aqui)
