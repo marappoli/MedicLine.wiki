@@ -37,7 +37,7 @@
 
 ## Diagramas de Classe
 
-![image](https://github.com/marappoli/MedicLine/assets/105222261/061335d9-b807-41c6-9500-73b9c5a8d889)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/6b5145eb-0d44-44d1-ae63-eb015b297e88)
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/552249ee-81ee-4433-bd37-feec9a8fbc17)
 
 
