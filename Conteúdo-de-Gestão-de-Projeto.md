@@ -88,10 +88,10 @@ No nosso projeto, usamos o GitHub para controlar a versão da wiki, onde armazen
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | UC01: Realizar Login| 3 | 1 | 1 | 1 | 6 | 1 | 6 | 23 | 3.8 |
 | UC02: Realizar Cadastro| 3 | 1 | 1 | 2 | 7 | 1 | 7 | 23 | 4.5 |
-| UC03: Consultar hospitais próximos| 3 | 2 | 2 | 4 | 10 | 1 | 10 | 23 | 6.4 |
-| UC04: Consultar tempo de espera | 3 | 2 | 2 | 4 | 10 | 1 | 10 | 23 | 6.4 |
+| UC03: Consultar hospitais próximos| 3 | 2 | 2 | 4 | 11 | 1 | 10 | 23 | 7.2 |
+| UC04: Consultar tempo de espera | 3 | 2 | 2 | 4 | 11 | 1 | 10 | 23 | 7.2 |
 
-**Total de PUC =** 21.1
+**Total de PUC =** 22.7
 
 ### Descrições
 
