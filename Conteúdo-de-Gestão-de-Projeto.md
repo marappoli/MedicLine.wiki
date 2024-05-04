@@ -91,7 +91,9 @@ No nosso projeto, usamos o GitHub para controlar a versão da wiki, onde armazen
 | UC03: Consultar hospitais próximos| 3 | 2 | 2 | 4 | 11 | 1 | 10 | 23 | 7.2 |
 | UC04: Consultar tempo de espera | 3 | 2 | 2 | 4 | 11 | 1 | 10 | 23 | 7.2 |
 
-**Total de PUC =** 22.7
+
+
+**Total de PUC =** 22.7 (Arredondando 23)
 
 ### Descrições
 
@@ -122,10 +124,10 @@ No nosso projeto, usamos o GitHub para controlar a versão da wiki, onde armazen
 
 ### Esforço, prazo e custo do projeto
 
-**Esforço:** 422 horas <br>
-**Prazo:** 20 dias <br>
-**Custo do projeto:** R$44.800,00 
+Valor por hora trabalhada: R$ 70/hora
+Jornada de trabalho: 8 horas/dia e 20h/PUC
+Funcionários: 4
 
-
-
-
+**Esforço:** 20 * 23 = 460 horas <br>
+**Prazo:** 460 / (8 * 4) = 15 dias <br>
+**Custo do projeto:** R$ 460 * 70 = 32.200,00
