@@ -130,4 +130,4 @@ Funcionários: 4
 
 **Esforço:** 20 * 23 = 460 horas <br>
 **Prazo:** 460 / (8 * 4) = 15 dias <br>
-**Custo do projeto:** R$ 460 * 70 = 32.200,00
+**Custo do projeto:** 460 * 70 = 32.200,00
