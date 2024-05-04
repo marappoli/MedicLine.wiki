@@ -8,4 +8,5 @@
 
 ### Cronograma e Orçamento
 
-<img src="https://github.com/marappoli/MedicLine/assets/79611160/ff6036ce-6962-470f-aff6-4d517838c52a" alt="image" style="width:200px;height:100px;"/>
+![image](https://github.com/marappoli/MedicLine/assets/79611160/e4cffef1-b8b0-48cb-9ff4-a507de8b4cd0)
+![image](https://github.com/marappoli/MedicLine/assets/79611160/ab6c5bd1-dff0-44e1-be8a-0108b57eacd6)
