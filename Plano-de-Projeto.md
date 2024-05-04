@@ -1,7 +1,9 @@
 ### Kanban
 
-![image](https://github.com/marappoli/MedicLine/assets/89867844/7b1665c1-eead-49b7-9361-8f6def76d94d)
-![image](https://github.com/marappoli/MedicLine/assets/89867844/ea041c77-5088-4dcd-a8d2-aff757430553)
+![image](https://github.com/marappoli/MedicLine/assets/79611160/70970bf4-a166-44d6-b94a-f4fc817dbf12)
+![image](https://github.com/marappoli/MedicLine/assets/79611160/e98ea6d8-b94b-4d39-9e1a-ca147355f13f)
+
+
 
 ***
 
