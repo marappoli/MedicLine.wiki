@@ -84,12 +84,12 @@ No nosso projeto, usamos o GitHub para controlar a versão da wiki, onde armazen
 
 ## Estimativa baseada em Pontos de UC
 
-| UC  | Tipo de interação | Regras de Negócio | Entidades | Tipos de Manipulação | Total de PNAs | Coeficiente | PA | DA | PUC |
+| UC | Tipo de interação | Regras de Negócio | Entidades | Tipos de Manipulação | Total de PNAs | Coeficiente | PA | DA | PUC |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | UC01: Realizar Login| 3 | 1 | 1 | 1 | 6 | 1 | 6 | 23 | 3.8 |
 | UC02: Realizar Cadastro| 3 | 1 | 1 | 2 | 7 | 1 | 7 | 23 | 4.5 |
-| UC03: Consultar hospitais próximos| 2 | 2 | 2 | 4 | 10 | 1 | 10 | 23 | 6.4 |
-| UC04: Consultar tempo de espera | 2 | 2 | 2 | 4 | 10 | 1 | 10 | 23 | 6.4 |
+| UC03: Consultar hospitais próximos| 3 | 2 | 2 | 4 | 10 | 1 | 10 | 23 | 6.4 |
+| UC04: Consultar tempo de espera | 3 | 2 | 2 | 4 | 10 | 1 | 10 | 23 | 6.4 |
 
 **Total de PUC =** 21.1
 
