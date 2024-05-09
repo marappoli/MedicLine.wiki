@@ -33,9 +33,14 @@
 ***
 
 ## Mensagens e Interfaces
-![image](https://github.com/marappoli/MedicLine/assets/89867844/6e964a19-5c93-47c1-8fa1-647032e6de92)
-![image](https://github.com/marappoli/MedicLine/assets/89867844/6f0425e0-1f1c-4467-abb4-c4130f1cc1cf)
+
+### **Serviço Paciente**
+![image](https://github.com/marappoli/MedicLine/assets/89867844/e499c2ac-ce96-49f9-aee4-395078ab8c88)
+### **Serviço Autenticar**
+![image](https://github.com/marappoli/MedicLine/assets/89867844/ac12038a-db1f-44f9-9731-af233fb71770)
+### **Serviço Autenticar**
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/7ad6c9d4-e8c4-458d-b78f-bbfcc6c25824)
+### **Serviço Autenticar**
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/b2b847bc-483b-4c69-aace-e938cf84dc85)
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/544cfaec-63de-4a1a-8d9c-89a5f3e070f9)
 
