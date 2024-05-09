@@ -38,10 +38,11 @@
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/e499c2ac-ce96-49f9-aee4-395078ab8c88)
 ### **Serviço Autenticar**
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/ac12038a-db1f-44f9-9731-af233fb71770)
-### **Serviço Autenticar**
-![image](https://github.com/marappoli/MedicLine/assets/89867844/7ad6c9d4-e8c4-458d-b78f-bbfcc6c25824)
-### **Serviço Autenticar**
+### **Serviço Localizar Paciente**
+![image](https://github.com/marappoli/MedicLine/assets/89867844/36b975ce-6eba-451e-ac44-668e3f656e81)
+### **Serviço Obter dados do Hospital**
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/b2b847bc-483b-4c69-aace-e938cf84dc85)
+### **Serviço Mensageria**
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/544cfaec-63de-4a1a-8d9c-89a5f3e070f9)
 
 
