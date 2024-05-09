@@ -37,11 +37,11 @@
 ### **Serviço Paciente**
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/e499c2ac-ce96-49f9-aee4-395078ab8c88)
 ### **Serviço Autenticar**
-![image](https://github.com/marappoli/MedicLine/assets/89867844/ac12038a-db1f-44f9-9731-af233fb71770)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/f1b9cd23-4fed-402e-8c0c-487eb394f3bd)
 ### **Serviço Localizar Paciente**
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/36b975ce-6eba-451e-ac44-668e3f656e81)
 ### **Serviço Obter dados do Hospital**
-![image](https://github.com/marappoli/MedicLine/assets/89867844/b2b847bc-483b-4c69-aace-e938cf84dc85)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/3aa43a31-55e9-4f52-bb0a-bc96c51e15cc)
 ### **Serviço Mensageria**
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/544cfaec-63de-4a1a-8d9c-89a5f3e070f9)
 
@@ -49,19 +49,19 @@
 ## Diagramas de Classe
 
 ### **Serviço Dados do Hospital**
-![image](https://github.com/marappoli/MedicLine/assets/89867844/6b5145eb-0d44-44d1-ae63-eb015b297e88)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/740673c6-9dda-4745-9e8f-91d439091343)
 
 ### **Serviço Localizar Paciente**
-![image](https://github.com/marappoli/MedicLine/assets/89867844/552249ee-81ee-4433-bd37-feec9a8fbc17)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/553d9761-db39-4359-b43a-716d4bf99e27)
 
-### **Serviço Dados Paciente**
-![image](https://github.com/marappoli/MedicLine/assets/89867844/ae3c3b35-bd72-43b3-b093-681ce58bcb15)
+### **Serviço Autenticar**
+![image](https://github.com/marappoli/MedicLine/assets/89867844/45a42243-3715-434d-9cb5-101ae171cdf6)
 
 ### **Serviço Paciente**
-![image](https://github.com/marappoli/MedicLine/assets/89867844/3b134335-c149-4081-b1e0-e714fb55b533)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/12342490-2c33-49d9-bacf-bccc6089240f)
 
 ### **Serviço Mensageria**
-![image](https://github.com/marappoli/MedicLine/assets/89867844/4d45d53c-a091-4f7e-8a28-ec99a7b95f2d)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/dffdd797-2a3d-41b7-b2e5-3399f7ece57e)
 
 
 
