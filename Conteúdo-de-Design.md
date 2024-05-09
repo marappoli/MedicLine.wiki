@@ -37,10 +37,19 @@
 
 ## Diagramas de Classe
 
+### **Serviço Dados do Hospital**
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/6b5145eb-0d44-44d1-ae63-eb015b297e88)
+
+### **Serviço Localizar Paciente**
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/552249ee-81ee-4433-bd37-feec9a8fbc17)
+
+### **Serviço Dados Paciente**
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/ae3c3b35-bd72-43b3-b093-681ce58bcb15)
+
+### **Serviço Paciente**
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/3b134335-c149-4081-b1e0-e714fb55b533)
+
+### **Serviço Mensageria**
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/4d45d53c-a091-4f7e-8a28-ec99a7b95f2d)
 
 
