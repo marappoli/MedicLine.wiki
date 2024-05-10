@@ -46,22 +46,22 @@
 ![image](https://github.com/marappoli/MedicLine/assets/89867844/544cfaec-63de-4a1a-8d9c-89a5f3e070f9)
 
 
-## Diagramas de Classe
+## Diagramas UML
 
 ### **Serviço Dados do Hospital**
-![image](https://github.com/marappoli/MedicLine/assets/89867844/740673c6-9dda-4745-9e8f-91d439091343)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/fa823ab7-74ed-498a-a9a0-cfe4cdd5db55)
 
 ### **Serviço Localizar Paciente**
-![image](https://github.com/marappoli/MedicLine/assets/89867844/553d9761-db39-4359-b43a-716d4bf99e27)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/a22475db-fa1e-4e17-b550-e7e200159a72)
 
 ### **Serviço Autenticar**
-![image](https://github.com/marappoli/MedicLine/assets/89867844/45a42243-3715-434d-9cb5-101ae171cdf6)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/fd94c049-3c1f-42b7-acc1-d89f6f714e51)
 
 ### **Serviço Paciente**
-![image](https://github.com/marappoli/MedicLine/assets/89867844/12342490-2c33-49d9-bacf-bccc6089240f)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/cd47de77-6777-4447-a1e3-912396e256e7)
 
 ### **Serviço Mensageria**
-![image](https://github.com/marappoli/MedicLine/assets/89867844/dffdd797-2a3d-41b7-b2e5-3399f7ece57e)
+![image](https://github.com/marappoli/MedicLine/assets/89867844/8bd7fe6a-68c5-4a8b-ac99-e07510920991)
 
 
 
