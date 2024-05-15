@@ -1,7 +1,6 @@
 ## Políticas e SLA's das Operações dos Serviços
 
 ### Serviço Autenticar:
-- **Integrabilidade:** Capacidade de integração com sistemas externos de forma segura e eficiente.
 - **Disponibilidade:** 99,5% de disponibilidade durante o horário comercial (de segunda a sexta-feira, das 8h às 18h).
 - **Tempo de resposta:** Máximo de 500ms para autenticar os dados do paciente.
 - **Suporte:** Suporte técnico disponível 24 horas por dia, 7 dias por semana, com uma janela de resolução de problemas de até 4 horas para problemas críticos.
