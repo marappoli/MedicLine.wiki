@@ -20,11 +20,11 @@
 
 ### Métricas de Negócio:
 
-- **Número de usuários ativos**: Esta métrica conta o número de usuários únicos que utilizam o aplicativo em um determinado período de tempo.
+- **Número de usuários ativos**: Esta métrica conta o número de usuários únicos que utilizam o aplicativo.
   
-- **Taxa de satisfação do usuário**: Esta métrica avalia a satisfação dos usuários com a experiência geral do aplicativo.
+- **Taxa de satisfação do usuário**: Esta métrica avalia a satisfação dos usuários pelo informativo de tempo de espera e recomendações de hospitais próximos.
   
-- **Taxa de retenção de usuários**: Esta métrica mede a proporção de usuários que continuam utilizando o aplicativo ao longo do tempo.
+- **Taxa de satisfação do hospital**: Esta métrica avalia a satisfação dos hospitais pelo desafogamento das filas de espera e pacientes
   
-- **Taxa de conversão de usuários em utilizadores dos serviços sugeridos pelo aplicativo**: Esta métrica avalia quantos usuários do aplicativo realmente utilizam os serviços recomendados pelo aplicativo.
+- **Taxa de conversão de usuários em utilizadores dos serviços sugeridos pelo aplicativo**: Esta métrica avalia quantos usuários do aplicativo realmente utilizam os serviços (Inclusão de plano de saúde, utilização do serviço de geolocalização, consulta do tempo de espera nas filas dos hospitais) recomendados pelo aplicativo.
 
