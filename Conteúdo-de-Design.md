@@ -25,7 +25,7 @@
 
 ### Serviço Obter dado do Hospital:
 - **Integrabilidade:** Capacidade de integração com sistemas hospitalares e bases de dados externas.
-- **Disponibilidade:** 98% de disponibilidade durante o horário comercial.
+- **Disponibilidade:** 98% de disponibilidade durante um período de 24 horas
 - **Tempo de resposta:** Máximo de 800ms para obter os dados do hospital.
 - **Suporte:** Suporte técnico disponível durante o horário comercial, com uma janela de resolução de problemas de até 6 horas para problemas críticos.
 
