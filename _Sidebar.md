@@ -16,7 +16,7 @@
 * [📑Conteúdo de Análise](https://github.com/marappoli/MedicLine/wiki/Conte%C3%BAdo-de-An%C3%A1lise)
 * [🖌️Conteúdo de Design](https://github.com/marappoli/MedicLine/wiki/Conte%C3%BAdo-de-Design)
 * [📔Conteúdo de Gerenciamento](https://github.com/marappoli/MedicLine/wiki/Conte%C3%BAdo-de-Gerenciamento)
-* [🏷️Conteúdo de Linha de Produto de Software](https://github.com/marappoli/MedicLine/wiki/Conte%C3%BAdo-de-Linha-de-Produto-de-Software)
+
 
 
 ***
